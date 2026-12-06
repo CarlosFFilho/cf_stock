@@ -93,6 +93,9 @@ Tabela `estoque_vendas`, com uma linha por dia, loja (`S001` a `S005`) e produto
 | `sazonalidade` | Estação do ano |
 | `demanda` | Demanda do dia (na atualização diária, média dos 3 últimos dias) |
 
+O conjunto de dados utilizado foi adaptado a partir do dataset [Retail Store Inventory and Demand Forecasting](https://www.kaggle.com/datasets/atomicd/retail-store-inventory-and-demand-forecasting), disponibilizado no Kaggle.
+
+
 ## Reposição sugerida
 
 A previsão usa um **Random Forest Regressor** em um pipeline do scikit-learn (imputação pela mediana e one-hot encoding), treinado com os **últimos 90 dias** de histórico.
@@ -114,23 +117,23 @@ streamlit run app.py
 
 ```
 .
-├── app.py             # Ponto de entrada: interface, barra lateral e montagem do dashboard
-├── config.py          # Constantes e configurações (tabela, lojas, produtos, paleta)
-├── banco.py           # Acesso ao PostgreSQL, atualização diária, estoque e vendas
+├── app.py             # Arquivo de inicialização da aplicação
+├── config.py          # Constantes e configurações
+├── banco.py           # Conexão com o banco de dados PostgreSQL
 ├── historico.py       # Carregamento, cache e filtros do histórico
-├── graficos.py        # KPIs e gráficos do dashboard (Plotly)
-├── modelo.py          # Random Forest e cálculo da reposição sugerida
+├── graficos.py        # KPIs e gráficos do dashboard
+├── modelo.py          # Cálculo da reposição sugerida
 ├── estilo.py          # CSS do aplicativo
 ├── logo.png           # Logo exibida na barra lateral
-├── fluxo_sistema.png  # Fluxograma do sistema
+├── fluxo_sistema.png  # Fluxograma do funcionamento da aplicação web
 ├── requirements.txt   # Dependências
 └── README.md
 ```
 
 ## Autor
 
-**Carlos**
+**Carlos Filho**
 Engenheiro Químico e Analista de Dados
 
-- LinkedIn: [adicione o link do seu perfil]
-- GitHub: [adicione o link do seu perfil]
+- LinkedIn: https://www.linkedin.com/in/carlos-filho-5a0a1a1a7
+- GitHub: https://github.com/CarlosFFilho
