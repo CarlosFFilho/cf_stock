@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Estoque e Vendas", layout="wide")  # primeiro comando Streamlit
+st.set_page_config(page_title="Estoque e Vendas", layout="wide")
 
 from config import LOJAS, PRODUTOS, CLIMAS_UI
 from banco import hoje, garantir_atualizacao_diaria, produto_estocado, produtos_vendidos
