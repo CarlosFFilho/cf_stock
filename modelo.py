@@ -9,7 +9,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.base import clone
 from sklearn.model_selection import RandomizedSearchCV, cross_val_score
 
-from config import TABELA
+from config import TABELA, LOJAS
 from banco import supabase, paginar, hoje, estacao
 
 
