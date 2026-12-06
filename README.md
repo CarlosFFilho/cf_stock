@@ -34,11 +34,11 @@ Com base no histórico de vendas, um modelo Random Forest prevê a demanda dos p
 **[Acesse o app no Streamlit](COLE-AQUI-O-LINK-DO-APP)**
 
 > [!NOTE]
-> Na versão pública, os botões **ADICIONAR AO ESTOQUE** e **REGISTRAR VENDA** da barra lateral estão **desativados**, para que nenhum visitante altere a base de dados. O restante do aplicativo pode ser explorado normalmente: filtros, dashboard e sugestões de reposição. O código dessas operações permanece no repositório, comentado.
+> Na versão pública, os botões **ADICIONAR AO ESTOQUE** e **REGISTRAR VENDA** da barra lateral estão **desativados**, para que nenhum visitante altere a base de dados. O restante do aplicativo pode ser explorado normalmente: filtros, dashboard e sugestões de reposição. O código dessas operações permanece no repositório, comentado. A **atualização diária automática** também está desativada: sem vendas registradas, os dias novos entrariam com venda zero e distorceriam as sugestões de reposição. Por isso, os dados exibidos são um recorte fixo do histórico. O restante do aplicativo pode ser explorado normalmente: filtros, dashboard e sugestões de reposição. O código dessas operações permanece no repositório, comentado.
 
 ## Funcionalidades
 
-- **Atualização diária automática:** ao abrir o app, cria as linhas do dia copiando o último estoque e estimando a demanda pela média dos 3 últimos dias. A rotina não duplica registros se o dia já foi atualizado.
+- **Atualização diária automática:** ao abrir o app, cria as linhas do dia copiando o último estoque e estimando a demanda pela média dos 3 últimos dias. A rotina não duplica registros se o dia já foi atualizado. *(Desativada na demonstração online.)*
 - **Adicionar estoque:** formulário na barra lateral que soma a quantidade ao nível de estoque do dia. *(Desativado na demonstração online.)*
 - **Registrar venda:** valida se há estoque disponível, atualiza as unidades vendidas e o estoque, e armazena preço, desconto, clima e preço da concorrência. *(Desativado na demonstração online.)*
 - **Dashboard interativo por loja**, com filtros de produtos e período:
@@ -52,7 +52,7 @@ Com base no histórico de vendas, um modelo Random Forest prevê a demanda dos p
 
 ## Fluxo de funcionamento
 
-1. **Atualização diária:** ao abrir o app, cria as linhas do dia no banco.
+1. **Atualização diária:** ao abrir o app, cria as linhas do dia no banco. Na demonstração online, essa etapa está desativada.
 2. **Entradas:** o usuário adiciona estoque ou registra vendas; cada operação atualiza a linha do dia e limpa o cache. Na demonstração online, essas operações estão desativadas.
 3. **Banco de dados:** a tabela `estoque_vendas` concentra todo o histórico.
 4. **Carregamento do histórico:** dias fechados ficam em cache por 24 h e o dia atual por 30 s.
