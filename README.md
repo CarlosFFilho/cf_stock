@@ -31,7 +31,7 @@ Com base no histórico de vendas, um modelo Random Forest prevê a demanda dos p
 
 ## Demonstração online
 
-**[Acesse o app no Streamlit]((https://cfstock-4q3kh.streamlit.app/))**
+**[Acesse o app no Streamlit](https://cfstock-4q3kh.streamlit.app/)**
 
 > [!NOTE]
 > Na versão pública, os botões **ADICIONAR AO ESTOQUE** e **REGISTRAR VENDA** da barra lateral estão **desativados**, para que nenhum visitante altere a base de dados. O restante do aplicativo pode ser explorado normalmente: filtros, dashboard e sugestões de reposição. O código dessas operações permanece no repositório, comentado. A **atualização diária automática** também está desativada: sem vendas registradas, os dias novos entrariam com venda zero e distorceriam as sugestões de reposição. Por isso, os dados exibidos são um recorte fixo do histórico. O restante do aplicativo pode ser explorado normalmente: filtros, dashboard e sugestões de reposição. O código dessas operações permanece no repositório, comentado.
