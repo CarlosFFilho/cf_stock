@@ -55,8 +55,8 @@ def barra_lateral():
             qtd_produto = st.number_input("QUANTIDADE", min_value=1, step=1)
             adicionar = st.form_submit_button("ADICIONAR AO ESTOQUE", type="primary")
 
-        if adicionar:
-            _resultado_operacao(*produto_estocado(id_loja, id_produto, int(qtd_produto)))
+        #if adicionar:
+            #_resultado_operacao(*produto_estocado(id_loja, id_produto, int(qtd_produto)))
 
         st.divider()
 
@@ -76,11 +76,8 @@ def barra_lateral():
                                                  step=0.01, format="%.2f")
             vender = st.form_submit_button("REGISTRAR VENDA", type="primary")
 
-        if vender:
-            _resultado_operacao(*produtos_vendidos(
-                v_id_produto, v_id_loja, int(quantidade), clima,
-                preco_unitario, desconto, preco_concorrencia,
-            ))
+        #if vender:
+            #_resultado_operacao(*produtos_vendidos(v_id_produto, v_id_loja, int(quantidade), clima,preco_unitario, desconto, preco_concorrencia))
 
 def botao_sugestoes():
     if st.button("SUGESTÕES DE REPOSIÇÃO", key="btn_sugestoes", use_container_width=True):
