@@ -131,7 +131,7 @@ def atualizar_estoque_vendas():
 
 @st.cache_data(ttl=3600, show_spinner=False)
 def garantir_atualizacao_diaria(hoje_str: str):
-    atualizar_estoque_vendas()
+    #atualizar_estoque_vendas()
 
 
 # 4. OPERAÇÕES: ESTOCAR E VENDER
