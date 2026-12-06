@@ -135,7 +135,6 @@ streamlit run app.py
 ## Autor
 
 **Carlos Filho**
-Engenheiro Químico e Analista de Dados
 
 - LinkedIn: https://www.linkedin.com/in/carlos-filho-5a0a1a1a7
 - GitHub: https://github.com/CarlosFFilho
