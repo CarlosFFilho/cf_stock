@@ -1,6 +1,6 @@
 # Sistema de Estoque e Vendas
 
-Aplicativo web para controle de estoque e vendas de uma rede de lojas, com dashboard interativo e sugestão de reposição por machine learning. Desenvolvido em Python com Streamlit e PostgreSQL.
+Aplicação web para gestão de estoque e vendas de uma rede de lojas, com dashboard interativo para acompanhamento de indicadores e módulo de sugestão de reposição de produtos baseado em machine learning. Desenvolvida em Python, utilizando Streamlit e PostgreSQL.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
@@ -27,7 +27,7 @@ Aplicativo web para controle de estoque e vendas de uma rede de lojas, com dashb
 
 O sistema acompanha o estoque e as vendas de **5 lojas** e **20 produtos**, mantendo uma linha por dia, loja e produto em uma tabela PostgreSQL. A cada dia, o app cria automaticamente os registros do dia a partir do último estoque conhecido; as entradas de estoque e as vendas são lançadas pela barra lateral e refletidas no dashboard.
 
-Com base no histórico recente, um modelo Random Forest estima a demanda dos próximos dias e sugere quanto repor de cada produto em cada loja.
+Com base no histórico de vendas, um modelo Random Forest prevê a demanda dos próximos dias e gera sugestões de reposição de produtos para cada loja, considerando a necessidade de estoque.
 
 ## Demonstração online
 
@@ -48,7 +48,7 @@ Com base no histórico recente, um modelo Random Forest estima a demanda dos pr�
   - ranking top 10 de vendas;
   - mapa de calor de vendas por dia e mês;
   - desempenho por estação do ano (sazonalidade).
-- **Reposição sugerida:** painel com a quantidade a repor por loja e produto, calculada por Random Forest.
+- **Reposição sugerida:** painel com a quantidade a repor por loja e produto.
 
 ## Fluxo de funcionamento
 
