@@ -76,6 +76,8 @@ O banco PostgreSQL é hospedado no [Supabase](https://supabase.com) e acessado p
 
 Tabela `estoque_vendas`, com uma linha por dia, loja (`S001` a `S005`) e produto (`P0001` a `P0020`):
 
+![Tabela estoque_vendas no banco de dados](database.png)
+
 | Coluna | Descrição |
 |---|---|
 | `data` | Data do registro |
