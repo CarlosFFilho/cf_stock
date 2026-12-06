@@ -8,7 +8,7 @@ st.set_page_config(page_title="Estoque e Vendas", layout="wide")  # primeiro com
 
 from config import LOJAS, PRODUTOS, CLIMAS_UI
 from banco import hoje, garantir_atualizacao_diaria, produto_estocado, produtos_vendidos
-from modelo import sugestao_reposicao
+from modelo import sugestao_reposicao, painel_sugestoes
 from historico import carregar_historico_loja, filtrar_historico
 from graficos import (
     grafico_kpis_vendas, grafico_estoque, grafico_faturamento_tempo,
